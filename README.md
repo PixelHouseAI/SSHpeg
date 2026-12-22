@@ -1,8 +1,15 @@
+<p align="center">
+  <img src="/SSHpeg_logo_2 (1).png" width="100" alt="SSHpeg logo" />
+</p>
 
-# SSHpeg — SSH connection, remote MP3 explorer + ID3 metadata editor
+<h1 align="center">SSHpeg</h1>
+
+<p align="center">
+  <strong>SSH connection, remote MP3 explorer + ID3 metadata editor.</strong>
+</p>
 
 A Windows desktop app (Python, `customtkinter`) that connects to a remote Linux
-server (such as a Raspberry Pi 3B) over SSH, browses `.mp3` files on an external
+server (such as a Raspberry Pi) over SSH, browses `.mp3` files on an external
 SSD over SFTP, and edits their ID3 tags directly on the server in single-file or
 batch mode.
 
@@ -647,6 +654,6 @@ messages, result rows and the `Edit again` / `Reload tags` / `Back` /
 explorer's selection is restored, and calls `confirm_close()` before closing
 the window.
 
-```
+## License
 
-```
+[MIT](LICENSE)
